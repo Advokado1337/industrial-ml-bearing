@@ -37,7 +37,7 @@ wheels/
 .vscode/
 .idea/
 
-# Data files - exclude raw and processed data but keep documentation
+# Data files
 data/raw/*
 data/processed/*
 !data/raw/.gitkeep
